@@ -40,7 +40,7 @@ class AdaptadorPlatillos(
         holder.itemNombre.text = platillo.nombre
         holder.itemDescripcion.text = platillo.descripcion
 
-        // Cargar imagen si tiene URI guardada
+        // aqui se carga la imagen
         if (platillo.imagenUri.isNotEmpty()) {
             try {
                 holder.itemFoto.setImageURI(Uri.parse(platillo.imagenUri))
@@ -51,7 +51,7 @@ class AdaptadorPlatillos(
             holder.itemFoto.setImageResource(R.drawable.icon_comida)
         }
 
-        // Diálogo informativo al tocar la tarjeta
+        // aqui se implementa la que se pueda tocar la tarjeta y lo muestra
         holder.itemView.setOnClickListener {
             AlertDialog.Builder(contexto)
                 .setTitle(platillo.nombre)
@@ -60,7 +60,7 @@ class AdaptadorPlatillos(
                 .show()
         }
 
-        // Botón Editar
+        // el boton de editar
         holder.itemEditar.setOnClickListener {
             val intent = Intent(contexto, ActualizarPlatilloActivity::class.java).apply {
                 putExtra("id_platillo", platillo.id)
@@ -68,7 +68,8 @@ class AdaptadorPlatillos(
             contexto.startActivity(intent)
         }
 
-        // Botón Eliminar con AlertDialog de confirmación + Toast
+        // el boton de eliminar con las tostadas
+        
         holder.itemEliminar.setOnClickListener {
             AlertDialog.Builder(contexto)
                 .setTitle(contexto.getString(R.string.dialog_eliminar_titulo))
