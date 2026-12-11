@@ -31,7 +31,7 @@ class PlatillosDataBaseHelper(context: Context) : SQLiteOpenHelper(
         onCreate(db)
     }
 
-    // ALTA (Insertar)
+    // para insertar
     fun guardarPlatillo(platillo: Platillo) {
         val db = writableDatabase
         val valores = ContentValues().apply {
@@ -43,7 +43,7 @@ class PlatillosDataBaseHelper(context: Context) : SQLiteOpenHelper(
         db.close()
     }
 
-    // CONSULTA GENERAL
+    // consultar platillos
     fun consultarPlatillos(): List<Platillo> {
         val listaPlatillos = mutableListOf<Platillo>()
         val db = readableDatabase
@@ -64,7 +64,7 @@ class PlatillosDataBaseHelper(context: Context) : SQLiteOpenHelper(
         return listaPlatillos
     }
 
-    // CONSULTA POR ID
+    //consutad id
     fun consultarPlatilloPorId(idPlatillo: Int): Platillo {
         val db = readableDatabase
         val consulta = "SELECT * FROM platillos WHERE id=$idPlatillo"
@@ -81,7 +81,7 @@ class PlatillosDataBaseHelper(context: Context) : SQLiteOpenHelper(
         return Platillo(id, nombre, descripcion, imagenUri)
     }
 
-    // MODIFICACIÓN (Actualizar)
+    // funcion de actualizar
     fun actualizarPlatillo(platillo: Platillo) {
         val db = writableDatabase
         val valores = ContentValues().apply {
@@ -98,7 +98,7 @@ class PlatillosDataBaseHelper(context: Context) : SQLiteOpenHelper(
         db.close()
     }
 
-    // BAJA (Eliminar)
+    //eliminar
     fun borrarPlatillo(idPlatillo: Int) {
         val db = writableDatabase
         db.delete("platillos", "id=?", arrayOf(idPlatillo.toString()))
