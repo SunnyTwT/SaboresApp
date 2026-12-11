@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <ImageView
+            android:id="@+id/ivFotoItem"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:contentDescription="@string/hint_nombre"
+            android:scaleType="centerCrop"
+            android:src="@drawable/icon_comida" />
+
+        <LinearLayout
+            android:id="@+id/llBotones"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/ivEditar"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:layout_marginEnd="10dp"
+                android:contentDescription="@string/txt_editar"
+                android:src="@drawable/icon_edit"
+                app:tint="?attr/colorPrimary" />
+
+            <ImageView
+                android:id="@+id/ivEliminar"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:contentDescription="@string/dialog_eliminar_titulo"
+                android:src="@drawable/icon_delete"
+                app:tint="@color/naranja_oscuro" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvNombreItem"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="8dp"
+            android:layout_toStartOf="@id/llBotones"
+            android:layout_toEndOf="@id/ivFotoItem"
+            android:text="@string/hint_nombre"
+            android:textColor="?attr/colorPrimary"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvDescItem"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvNombreItem"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginEnd="8dp"
+            android:layout_toStartOf="@id/llBotones"
+            android:layout_toEndOf="@id/ivFotoItem"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:text="@string/hint_descripcion"
+            android:textSize="14sp" />
+
+    </RelativeLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta Principal Gastronómica -->
+    <color name="naranja_principal">#E65100</color>
+    <color name="naranja_oscuro">#BF360C</color>
+    <color name="naranja_claro">#FFB74D</color>
+
+    <!-- Fondos y Textos Modo Claro -->
+    <color name="fondo_claro">#FFF8F5</color>
+    <color name="tarjeta_claro">#FFFFFF</color>
+    <color name="texto_claro">#212121</color>
+    <color name="subtexto_claro">#616161</color>
+
+    <!-- Fondos y Textos Modo Oscuro -->
+    <color name="fondo_oscuro">#121212</color>
+    <color name="tarjeta_oscuro">#1E1E1E</color>
+    <color name="texto_oscuro">#F5F5F5</color>
+    <color name="subtexto_oscuro">#BDBDBD</color>
+</resources>

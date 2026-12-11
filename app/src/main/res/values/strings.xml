@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sabores App</string>
+    <string name="titulo_platillos">Mis Platillos</string>
+    <string name="txt_agregar">Agregar Platillo</string>
+    <string name="txt_editar">Editar Platillo</string>
+    <string name="hint_nombre">Nombre del platillo</string>
+    <string name="hint_descripcion">Ingredientes o descripción</string>
+    <string name="btn_seleccionar_foto">Seleccionar foto de galería</string>
+
+    <!-- menu de arriba -->
+    <string name="menu_inicio">Platillos</string>
+    <string name="menu_nosotros">Nosotros</string>
+    <string name="menu_info">Información de la App</string>
+
+    <!-- menu rancio -->
+    <string name="titulo_nosotros">Sobre Nosotros</string>
+    <string name="desc_equipo">Aplicación móvil desarrollada para la gestión de recetas y platillos favoritos.
+
+Universidad Tecnológica de Morelia (UTM)
+Tecnologías de la Información</string>
+    <string name="integrantes_lista">Integrantes del Equipo:
+
+• Cristofer Etniel García Chávez
+• Loor Cabrera Sánchez
+• Wendy Natsuki Razo Castro
+</string>
+
+    <!-- dialogos y toast toats tostadas -->
+    <string name="dialog_eliminar_titulo">Eliminar platillo</string>
+    <string name="dialog_eliminar_mensaje">¿Estás seguro de que deseas eliminar este platillo?</string>
+    <string name="btn_si">Eliminar</string>
+    <string name="btn_no">Cancelar</string>
+    <string name="btn_cerrar">Cerrar</string>
+    <string name="toast_guardado">Platillo guardado correctamente</string>
+    <string name="toast_actualizado">Platillo actualizado</string>
+    <string name="toast_eliminado">Platillo eliminado</string>
+    <string name="toast_campos_vacios">Por favor llena el nombre y la descripción</string>
+</resources>

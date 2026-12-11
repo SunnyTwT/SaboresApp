@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/icon_comida"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/icon_comida"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SaboresApp"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".NosotrosActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ActualizarPlatilloActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".AgregarPlatilloActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+    </application>
+
+</manifest>
